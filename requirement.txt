@@ -1,0 +1,16 @@
+# Installing Steps:
+##### creating + filling >> "requirement.txt" steps:
+######### echo "fastapi" >> requirement.txt
+######### echo "uvicorn" >> requirement.txt
+######### echo "langchain" >> requirement.txt
+######### echo "langgraph" >> requirement.txt
+##### installing >> "requirement.txt" steps:
+######### pip install -r requirement.txt
+
+# Required Packages
+fastapi
+uvicorn
+langchain
+langgraph
+langchain-openai
+langchain-core
